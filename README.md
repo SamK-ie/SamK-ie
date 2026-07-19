@@ -8,7 +8,7 @@ I focus on building full-stack applications, modular architectures, and working 
 ---
 
 ### Tech Stack & Tools
-* Languages: Java, Python, JavaScript
+* Languages: Java, JavaScript
 * Backend & Testing: Node.js / Express, OOP Architecture, Performance Benchmarking
 * Frontend: HTML5/CSS3, Bootstrap, Angular / Ionic
 * Automation: Shell Scripting
